@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+best_mlp.pt
+*.pt
+cardio_train.csv
+data/
+01_MLP_files/
+02_CNN_files/
