@@ -8,3 +8,7 @@ cardio_train.csv
 data/
 01_MLP_files/
 02_CNN_files/
+03_RNN_files/
+01_MLP.md
+02_CNN.md
+03_RNN.md

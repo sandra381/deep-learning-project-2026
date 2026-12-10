@@ -1,0 +1,24 @@
+# Librerías base de manipulación de datos y matemáticas
+numpy>=1.24.0
+pandas>=2.0.0
+
+# Librerías de visualización
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Librerías de Machine Learning y métricas (Scikit-Learn)
+scikit-learn>=1.2.0
+
+# Framework de Deep Learning (PyTorch y Torchvision)
+# Nota: Si tenés GPU NVIDIA, se recomienda instalar la versión con CUDA desde la página oficial de PyTorch.
+torch>=2.0.0
+torchvision>=0.15.0
+
+# Herramienta para ver el resumen de las arquitecturas de los modelos (parámetros y capas)
+torchinfo>=1.8.0
+
+# Herramienta para descargar los datasets desde Kaggle de forma automática
+kagglehub>=0.1.0
+
+# Entorno para ejecutar los notebooks
+jupyter>=1.0.0
